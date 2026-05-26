@@ -1,0 +1,6 @@
+{
+  "name": "FocusFlow",
+  "description": "A minimalist and modern Pomodoro productivity app to keep you focused with customizable timers, curated background focus audio, built-in task tracking, daily streak achievements, and detailed statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
